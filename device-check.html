@@ -1,0 +1,94 @@
+<!-- Ergebnis Gerätetest: noch offen (vom Nutzer auszufüllen) -->
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Low Bar – Gerätetest</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 16px; line-height: 1.4; }
+    button { font-size: 1.1em; padding: 12px 16px; margin: 6px 6px 6px 0; }
+    ul { padding-left: 20px; }
+    li.de { font-weight: bold; }
+    #status { margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Gerätetest</h1>
+
+  <h2>Stimmen</h2>
+  <ul id="voices"><li>Lade Stimmen…</li></ul>
+
+  <h2>Tests</h2>
+  <button id="btn-speak">Ansage</button>
+  <button id="btn-tone">Ton</button>
+  <button id="btn-wakelock">Wake Lock</button>
+
+  <div id="status"></div>
+
+  <script>
+    const voicesEl = document.getElementById('voices');
+    const statusEl = document.getElementById('status');
+    let audioCtx = null;
+    let wakeLockSentinel = null;
+
+    function setStatus(text) {
+      statusEl.textContent = text;
+    }
+
+    function renderVoices() {
+      const voices = speechSynthesis.getVoices();
+      voicesEl.innerHTML = '';
+      if (voices.length === 0) {
+        voicesEl.innerHTML = '<li>Keine Stimmen gefunden</li>';
+        return;
+      }
+      for (const v of voices) {
+        const li = document.createElement('li');
+        li.textContent = `${v.name} (${v.lang})`;
+        if (v.lang.startsWith('de-')) li.classList.add('de');
+        voicesEl.appendChild(li);
+      }
+    }
+
+    speechSynthesis.addEventListener('voiceschanged', renderVoices);
+    renderVoices();
+
+    document.getElementById('btn-speak').addEventListener('click', () => {
+      const voice = speechSynthesis.getVoices().find(v => v.lang.startsWith('de-DE'));
+      const utter = new SpeechSynthesisUtterance('Nächste Übung: Dead Bug, 10 pro Seite');
+      utter.lang = 'de-DE';
+      if (voice) utter.voice = voice;
+      speechSynthesis.speak(utter);
+      setStatus(voice ? `Ansage mit Stimme: ${voice.name}` : 'Keine de-DE-Stimme gefunden, Standardstimme verwendet');
+    });
+
+    document.getElementById('btn-tone').addEventListener('click', () => {
+      audioCtx = audioCtx || new AudioContext();
+      const osc = audioCtx.createOscillator();
+      osc.type = 'sine';
+      osc.frequency.value = 880;
+      osc.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + 0.15);
+      setStatus('Ton gespielt (880 Hz, 150 ms)');
+    });
+
+    document.getElementById('btn-wakelock').addEventListener('click', async () => {
+      if (!('wakeLock' in navigator)) {
+        setStatus('Wake Lock nicht unterstützt');
+        return;
+      }
+      try {
+        wakeLockSentinel = await navigator.wakeLock.request('screen');
+        setStatus('Wake Lock aktiv');
+        wakeLockSentinel.addEventListener('release', () => {
+          setStatus('Wake Lock freigegeben');
+        });
+      } catch (err) {
+        setStatus(`Wake Lock fehlgeschlagen: ${err.name}: ${err.message}`);
+      }
+    });
+  </script>
+</body>
+</html>

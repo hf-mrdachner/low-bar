@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.superpowers/
+
+# Local planning docs (not published)
+SPEC.md
+docs/
