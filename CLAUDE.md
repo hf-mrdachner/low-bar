@@ -13,14 +13,13 @@ Target device: Android Chrome. Hosted on GitHub Pages from the repo root.
 ## Commands
 
 - `npm test` — runs `node --test "tests/**/*.test.js"`. Node built-in runner only.
-- Local preview: `npx serve .` (or any static server). Needs `localhost`/HTTPS for wake lock; the SW only runs on the deployed site.
+- Local preview: `npx serve .` (or any static server). Needs `localhost`/HTTPS for SW and wake lock.
 
 ## Service worker
 
-When publishing changed app files (push to `main` → GitHub Pages), **bump `CACHE` in `sw.js`** once
-(`lowbar-v4` → `lowbar-v5`, …). Not needed per change: the SW is not registered on `localhost`. If one is still
-installed there from earlier, unregister it once in DevTools (Application → Service workers).
-When adding a new file the app loads, **add it to `FILES` in `sw.js`**, or it won't work offline.
+`sw.js` is network-first: online it always serves current files and refreshes the cache; offline (or after a
+2.5 s timeout) it serves the cached copy. So `CACHE` never needs bumping on changes.
+When adding a new file the app loads, **add it to `FILES` in `sw.js`**, or it won't work offline on first use.
 
 ## Architecture
 

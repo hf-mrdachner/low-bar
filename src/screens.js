@@ -88,7 +88,7 @@ const CATEGORIES = [
   ['kata', 'Kata'], ['mobility', 'Mobility'],
 ];
 
-export function statsScreen({ current, longest, freezes, today, status, exercises, error, version = '' }) {
+export function statsScreen({ current, longest, freezes, today, status, exercises, error }) {
   const cells = heatmapDays(today, 12).map((row) => row.map((day) => {
     const cls = day > today ? 'future' : (status[day] || 'empty');
     return `<span class="cell ${cls}" title="${esc(day)}"></span>`;
@@ -119,8 +119,7 @@ export function statsScreen({ current, longest, freezes, today, status, exercise
     <input type="file" id="import-file" accept="application/json,.json" hidden>
     <h2>Übungen</h2>
     ${groups}
-    <button data-action="home">Zurück</button>
-    ${version ? `<div class="center label">Version ${esc(version)}</div>` : ''}`;
+    <button data-action="home">Zurück</button>`;
 }
 
 export function importConfirmScreen({ entries, freezes }) {

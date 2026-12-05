@@ -1,5 +1,5 @@
-// Bump CACHE when publishing changed app files (lowbar-v4 -> lowbar-v5, ...). Not registered on localhost.
-const CACHE = 'lowbar-v4';
+// Network-first (see fetch handler), so CACHE never needs bumping. Only change it to drop old entries on purpose.
+const CACHE = 'lowbar';
 const FILES = [
   './',
   'index.html',
@@ -32,16 +32,28 @@ self.addEventListener('activate', (e) => {
   );
 });
 
+// Network first: online you always get the current files (and the cache is refreshed);
+// offline, or if the network takes longer than TIMEOUT_MS, the cached copy is served.
+const TIMEOUT_MS = 2500;
+
+function fromNetwork(req) {
+  return fetch(req).then((res) => {
+    if (res.ok && res.type === 'basic') {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(req, copy));
+    }
+    return res;
+  });
+}
+
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  const network = fromNetwork(req);
+  const timeout = new Promise((resolve) => setTimeout(resolve, TIMEOUT_MS));
   e.respondWith(
-    caches.match(req).then((hit) => hit || fetch(req).then((res) => {
-      if (res.ok && res.type === 'basic') {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(req, copy));
-      }
-      return res;
-    }))
+    Promise.race([network.catch(() => undefined), timeout])
+      .then((res) => res || caches.match(req))
+      .then((res) => res || network)
   );
 });

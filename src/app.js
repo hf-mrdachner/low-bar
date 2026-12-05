@@ -7,9 +7,6 @@ import { createPlayer } from './player.js';
 import { initAudio, speak, beep, acquireWakeLock, releaseWakeLock } from './audio.js';
 import { startScreen, sessionScreen, doneScreen, errorScreen, detailsScreen, statsScreen, importConfirmScreen } from './screens.js';
 
-// Must match the CACHE suffix in sw.js (lowbar-v2).
-const APP_VERSION = 'v2';
-
 const root = document.getElementById('app');
 let exercises = [];
 let state = null;
@@ -52,7 +49,7 @@ function render(name, arg) {
     const today = todayLocal();
     root.innerHTML = statsScreen({
       current: currentStreak(state.history, today), longest: longestStreak(state.history),
-      freezes: state.freezes, today, status: dayStatus(state.history), exercises, error: arg, version: APP_VERSION,
+      freezes: state.freezes, today, status: dayStatus(state.history), exercises, error: arg,
     });
   } else if (name === 'import') {
     root.innerHTML = importConfirmScreen({
@@ -223,8 +220,6 @@ async function init() {
 
 init();
 
-// No service worker on localhost: its cache-first strategy would hide changes during development.
-const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname);
-if ('serviceWorker' in navigator && !isLocal) {
+if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }
