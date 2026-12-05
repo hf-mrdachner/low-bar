@@ -25,6 +25,7 @@ h2 { font-size: 1.2rem; margin: 8px 0 0; color: #aaa; }
 .big { font-size: 2.4rem; font-weight: 700; }
 .stats { justify-content: space-around; }
 .cue { color: #9cf; }
+ul.tips { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 4px; }
 a.video { color: #9cf; font-size: 1.3rem; }
 .heatmap { display: grid; grid-template-columns: repeat(12, 1fr); gap: 4px; }
 .cell { aspect-ratio: 1; border-radius: 3px; background: #2a2a2a; }

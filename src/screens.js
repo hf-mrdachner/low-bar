@@ -71,10 +71,13 @@ export function errorScreen(message) {
 export function detailsScreen(ex) {
   const video = ex.video_url && /^https:\/\//.test(ex.video_url)
     ? `<a class="video" href="${esc(ex.video_url)}" target="_blank" rel="noopener">Video ansehen</a>` : '';
+  const tips = ex.tips?.length
+    ? `<h2>Worauf achten</h2><ul class="tips">${ex.tips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '';
   return `
     <div class="ex-name">${esc(ex.name)}</div>
     <p>${esc(ex.description)}</p>
     <p class="cue">${esc(ex.cue)}</p>
+    ${tips}
     ${video}
     <button data-action="back">Zurück</button>`;
 }
