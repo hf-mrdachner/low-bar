@@ -13,7 +13,7 @@ Target device: Android Chrome. Hosted on GitHub Pages from the repo root.
 ## Commands
 
 - `npm test` — runs `node --test "tests/**/*.test.js"`. Node built-in runner only.
-- Local preview: `npx serve .` (or any static server). Needs `localhost`/HTTPS for SW and wake lock.
+- Local preview: `npx serve .` (or any static server). Needs `localhost`/HTTPS for wake lock; the SW only runs on the deployed site.
 
 ## Service worker
 

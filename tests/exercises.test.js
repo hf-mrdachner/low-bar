@@ -44,3 +44,8 @@ test('tips is an array of non-empty strings, 3–4 for core and mobility', () =>
     }
   }
 });
+test('core and mobility tips mention breathing', () => {
+  for (const e of pool.filter((x) => [...CORE, 'mobility'].includes(x.category))) {
+    assert.ok(e.tips.some((t) => /atm/i.test(t)), `${e.id}: breathing tip`);
+  }
+});
