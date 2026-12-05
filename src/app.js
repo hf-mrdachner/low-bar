@@ -223,6 +223,8 @@ async function init() {
 
 init();
 
-if ('serviceWorker' in navigator) {
+// No service worker on localhost: its cache-first strategy would hide changes during development.
+const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname);
+if ('serviceWorker' in navigator && !isLocal) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }

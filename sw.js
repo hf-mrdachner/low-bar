@@ -1,4 +1,4 @@
-// Bei jeder Änderung an App-Dateien CACHE hochzählen (lowbar-v2, ...).
+// Bump CACHE when publishing changed app files (lowbar-v4 -> lowbar-v5, ...). Not registered on localhost.
 const CACHE = 'lowbar-v4';
 const FILES = [
   './',

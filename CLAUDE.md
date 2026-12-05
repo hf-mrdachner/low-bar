@@ -17,7 +17,9 @@ Target device: Android Chrome. Hosted on GitHub Pages from the repo root.
 
 ## Service worker
 
-Whenever any cached app file changes, **bump `CACHE` in `sw.js`** (`lowbar-v2` → `lowbar-v3`, …).
+When publishing changed app files (push to `main` → GitHub Pages), **bump `CACHE` in `sw.js`** once
+(`lowbar-v4` → `lowbar-v5`, …). Not needed per change: the SW is not registered on `localhost`. If one is still
+installed there from earlier, unregister it once in DevTools (Application → Service workers).
 When adding a new file the app loads, **add it to `FILES` in `sw.js`**, or it won't work offline.
 
 ## Architecture
