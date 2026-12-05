@@ -2,11 +2,11 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { describe, buildTimeline, estimateDuration } from '../src/timeline.js';
 
-const plank = { id: 'plank', name: 'Plank', mode: 'duration', reps: null, duration_s: 30, time_budget_s: null, per_side: false };
+const plank = { id: 'plank', name: 'Plank', cue: 'Körper bildet eine Linie.', mode: 'duration', reps: null, duration_s: 30, time_budget_s: null, per_side: false };
 const sidePlank = { id: 'side-plank', name: 'Seitstütz', mode: 'duration', reps: null, duration_s: 30, time_budget_s: null, per_side: true };
-const deadBug = { id: 'dead-bug', name: 'Dead Bug', mode: 'reps', reps: 10, duration_s: null, time_budget_s: 45, per_side: true };
+const deadBug = { id: 'dead-bug', name: 'Dead Bug', cue: 'Rücken bleibt am Boden.', mode: 'reps', reps: 10, duration_s: null, time_budget_s: 45, per_side: true };
 const superman = { id: 'superman', name: 'Superman', mode: 'reps', reps: 10, duration_s: null, time_budget_s: 45, per_side: false };
-const kata = { id: 'kata', name: 'Kata', mode: 'open', reps: null, duration_s: null, time_budget_s: null, per_side: false };
+const kata = { id: 'kata', name: 'Kata', cue: 'Ruhig atmen.', mode: 'open', reps: null, duration_s: null, time_budget_s: null, per_side: false };
 
 test('describe', () => {
   assert.equal(describe(deadBug), 'Dead Bug, 10 pro Seite');
@@ -27,9 +27,17 @@ test('buildTimeline circuit', () => {
   assert.equal(estimateDuration(steps), 395);
 });
 
+test('cue is spoken at the start of the first work step in round 1 only', () => {
+  const steps = buildTimeline([plank, deadBug, superman], 2);
+  const work = steps.filter(s => s.type === 'work').map(s => s.announce);
+  // round 1: plank, dead-bug left, dead-bug right, superman (no cue); round 2: none
+  assert.deepEqual(work, ['Körper bildet eine Linie.', 'Rücken bleibt am Boden.', null, null, null, null, null, null]);
+});
+
 test('open exercise', () => {
   const steps = buildTimeline([kata], 1);
   assert.deepEqual(steps.map(s => s.type), ['lead-in', 'open']);
   assert.equal(steps[1].duration_s, null);
+  assert.equal(steps[1].announce, 'Ruhig atmen.');
   assert.equal(estimateDuration(steps), 5);
 });

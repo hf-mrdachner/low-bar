@@ -1,5 +1,5 @@
 // Bei jeder Änderung an App-Dateien CACHE hochzählen (lowbar-v2, ...).
-const CACHE = 'lowbar-v2';
+const CACHE = 'lowbar-v4';
 const FILES = [
   './',
   'index.html',

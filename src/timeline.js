@@ -25,17 +25,20 @@ export function buildTimeline(exercises, rounds) {
       } else {
         steps.push(step('pause', ex.id, null, PAUSE_S, `Pause, 10 Sekunden. Nächste Übung: ${text}`));
       }
+      // Execution cue once, as the first set starts (round 1 only). Spoken here rather than
+      // with the preceding announcement, which the next beep/countdown would cut off.
+      const cue = r === 0 ? (ex.cue ?? null) : null;
       if (ex.mode === 'open') {
-        steps.push(step('open', ex.id, null, null, null));
+        steps.push(step('open', ex.id, null, null, cue));
         continue;
       }
       const dur = ex.mode === 'duration' ? ex.duration_s : ex.time_budget_s;
       if (ex.per_side) {
-        steps.push(step('work', ex.id, 'left', dur, null));
+        steps.push(step('work', ex.id, 'left', dur, cue));
         steps.push(step('switch', ex.id, null, SWITCH_S, 'Wechsel'));
         steps.push(step('work', ex.id, 'right', dur, null));
       } else {
-        steps.push(step('work', ex.id, null, dur, null));
+        steps.push(step('work', ex.id, null, dur, cue));
       }
     }
   }
