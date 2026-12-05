@@ -35,3 +35,12 @@ test('text fields are non-empty and video_url is null or https', () => {
 test('each core category has at least 3 exercises', () => {
   for (const c of CORE) assert.ok(pool.filter((e) => e.category === c).length >= 3, c);
 });
+test('tips is an array of non-empty strings, 3–4 for core and mobility', () => {
+  for (const e of pool) {
+    assert.ok(Array.isArray(e.tips), `${e.id}: tips array`);
+    for (const t of e.tips) assert.ok(text(t), `${e.id}: tip text`);
+    if ([...CORE, 'mobility'].includes(e.category)) {
+      assert.ok(e.tips.length >= 3 && e.tips.length <= 4, `${e.id}: 3–4 tips`);
+    }
+  }
+});

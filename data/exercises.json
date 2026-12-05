@@ -14,8 +14,14 @@
     "duration_s": 30,
     "per_side": false,
     "time_budget_s": null,
-    "cue": "Körper bildet eine Linie, Gesäß und Bauch fest.",
+    "cue": "Eine Linie vom Kopf bis zur Ferse, ruhig weiteratmen.",
     "description": "Unterarmstütz, Ellbogen unter den Schultern. Becken weder absinken noch hochschieben, ruhig weiteratmen.",
+    "tips": [
+      "Ellbogen direkt unter den Schultern, Unterarme drücken in den Boden.",
+      "Gesäß und Oberschenkel anspannen, damit das Becken nicht durchhängt.",
+      "Blick zu den Händen, Nacken lang.",
+      "Gleichmäßig weiteratmen, nicht die Luft anhalten."
+    ],
     "video_url": "https://www.youtube.com/watch?v=Gg1Hh99hHa0",
     "license": {
       "short_name": "own",
@@ -37,8 +43,14 @@
     "duration_s": null,
     "per_side": true,
     "time_budget_s": 45,
-    "cue": "Lendenwirbelsäule bleibt am Boden, langsam ausatmen.",
+    "cue": "Beim Absenken ausatmen, Lendenwirbelsäule bleibt am Boden.",
     "description": "Rückenlage, Arme senkrecht, Knie 90°. Gegengleich Arm und Bein absenken.",
+    "tips": [
+      "Ausatmen, während Arm und Bein sinken, einatmen beim Zurückholen.",
+      "Der untere Rücken bleibt die ganze Zeit am Boden. Hebt er ab, weniger tief absenken.",
+      "Langsam bewegen, Tempo nimmt die Arbeit aus dem Bauch.",
+      "Rippen locker Richtung Becken ziehen."
+    ],
     "video_url": "https://www.youtube.com/watch?v=xGEmmJZdf5g",
     "license": {
       "short_name": "own",
@@ -60,8 +72,14 @@
     "duration_s": 30,
     "per_side": false,
     "time_budget_s": null,
-    "cue": "Unterer Rücken bleibt fest am Boden.",
+    "cue": "Rippen nach unten, unterer Rücken am Boden, kurz und ruhig atmen.",
     "description": "Rückenlage, Arme und Beine gestreckt anheben, Schulterblätter lösen sich vom Boden. Position halten.",
+    "tips": [
+      "Beim Hineingehen ausatmen und den Bauch fest machen.",
+      "Rippen Richtung Becken ziehen, der untere Rücken bleibt am Boden.",
+      "Hebt sich der Rücken, Knie beugen oder Arme näher zum Körper nehmen.",
+      "In der Position kurz und kontrolliert weiteratmen."
+    ],
     "video_url": "https://www.youtube.com/watch?v=0rmsQlnCM60",
     "license": {
       "short_name": "own",
@@ -84,8 +102,14 @@
     "duration_s": null,
     "per_side": false,
     "time_budget_s": 45,
-    "cue": "Rumpf bleibt starr, nur die Schultern bewegen sich.",
+    "cue": "Rumpf bleibt starr, ruhig atmen, nur die Schultern bewegen sich.",
     "description": "Unterarmstütz, den Körper langsam vor und zurück schieben. Becken hält die Höhe.",
+    "tips": [
+      "Unterarmstütz, Ellbogen unter den Schultern, Gesäß fest.",
+      "Langsam und kontrolliert schieben, etwa 2 Sekunden vor, 2 zurück.",
+      "Becken hält die Höhe: weder durchhängen noch hochschieben.",
+      "Nicht die Luft anhalten, gleichmäßig weiteratmen."
+    ],
     "video_url": "https://www.youtube.com/watch?v=iMrHL_4xkS8",
     "license": {
       "short_name": "own",
@@ -108,8 +132,14 @@
     "duration_s": 30,
     "per_side": true,
     "time_budget_s": null,
-    "cue": "Hüfte hoch, Körper in einer Linie.",
+    "cue": "Hüfte hoch, Körper in einer Linie, ruhig weiteratmen.",
     "description": "Seitlich auf dem Unterarm abstützen, Beine gestreckt. Becken oben halten, nicht nach vorn oder hinten kippen.",
+    "tips": [
+      "Ellbogen direkt unter der Schulter.",
+      "Hüfte leicht Richtung Decke schieben, sie sackt nicht ab.",
+      "Becken nicht nach vorn oder hinten kippen lassen.",
+      "Leichter: unteres Knie am Boden abstützen."
+    ],
     "video_url": null,
     "license": {
       "short_name": "own",
@@ -132,8 +162,14 @@
     "duration_s": null,
     "per_side": true,
     "time_budget_s": 45,
-    "cue": "Becken bleibt ruhig, Rücken neutral.",
+    "cue": "Beim Strecken ausatmen, Becken bleibt ruhig.",
     "description": "Vierfüßlerstand. Gegengleich Arm und Bein waagerecht strecken, kurz halten und zurückführen.",
+    "tips": [
+      "Hände unter den Schultern, Knie unter der Hüfte.",
+      "Ausatmen beim Strecken, einatmen beim Zurückführen.",
+      "Arm und Bein nur bis zur Waagerechten, kein Hohlkreuz.",
+      "Becken kippt nicht zur Seite. Klappt das nicht, erst nur das Bein strecken."
+    ],
     "video_url": "https://www.youtube.com/watch?v=8C-ahX4UROM",
     "license": {
       "short_name": "own",
@@ -156,8 +192,14 @@
     "duration_s": null,
     "per_side": true,
     "time_budget_s": 45,
-    "cue": "Hüfte schaukelt nicht, Füße etwas breiter stellen.",
+    "cue": "Hüfte schaukelt nicht, Füße etwas breiter, ruhig weiteratmen.",
     "description": "Hohe Plank. Abwechselnd mit einer Hand die gegenüberliegende Schulter berühren, ohne das Becken zu drehen.",
+    "tips": [
+      "Hände unter den Schultern, Finger gespreizt, Boden wegdrücken.",
+      "Füße etwas breiter als hüftbreit, das gibt Stabilität.",
+      "Becken bleibt waagerecht und zeigt zum Boden.",
+      "Lieber langsam und ruhig als viele Taps."
+    ],
     "video_url": "https://www.youtube.com/watch?v=cqjbfXLh_DE",
     "license": {
       "short_name": "own",
@@ -180,8 +222,14 @@
     "duration_s": null,
     "per_side": true,
     "time_budget_s": 45,
-    "cue": "Langsam absenken, kontrolliert wieder hoch.",
+    "cue": "Beim Absenken einatmen, beim Hochdrücken ausatmen.",
     "description": "Seitstütz auf dem Unterarm. Hüfte Richtung Boden absenken und wieder anheben.",
+    "tips": [
+      "Ellbogen unter der Schulter, Schultern über der Hüfte.",
+      "Hüfte kontrolliert Richtung Boden sinken lassen, nicht ablegen.",
+      "Mit der seitlichen Bauchmuskulatur wieder hochdrücken, dabei ausatmen.",
+      "Körper bleibt in einer Ebene, nicht nach vorn kippen."
+    ],
     "video_url": "https://www.youtube.com/watch?v=V4A0wIh5HNk",
     "license": {
       "short_name": "own",
@@ -204,8 +252,14 @@
     "duration_s": 30,
     "per_side": false,
     "time_budget_s": null,
-    "cue": "Gesäß fest, Rippen unten, kein Hohlkreuz.",
+    "cue": "Gesäß fest, Rippen unten, ruhig weiteratmen.",
     "description": "Rückenlage, Füße aufgestellt. Becken anheben, bis Schultern, Hüfte und Knie eine Linie bilden, und halten.",
+    "tips": [
+      "Füße hüftbreit, Fersen nah am Gesäß.",
+      "Beim Hochkommen ausatmen, dann gleichmäßig weiteratmen.",
+      "Oben eine Linie von Schultern über Hüfte zu Knien, kein Hohlkreuz.",
+      "Spannung aus dem Gesäß, nicht aus dem unteren Rücken."
+    ],
     "video_url": "https://www.youtube.com/watch?v=wQQ6N5piDG0",
     "license": {
       "short_name": "own",
@@ -228,8 +282,14 @@
     "duration_s": null,
     "per_side": false,
     "time_budget_s": 45,
-    "cue": "Oben kurz das Gesäß anspannen.",
+    "cue": "Beim Hochdrücken ausatmen, oben kurz das Gesäß anspannen.",
     "description": "Rückenlage, Füße aufgestellt. Becken kontrolliert anheben und wieder absenken.",
+    "tips": [
+      "Füße hüftbreit, durch die Fersen drücken.",
+      "Ausatmen beim Anheben, einatmen beim Absenken.",
+      "Oben nicht ins Hohlkreuz, Rippen bleiben unten.",
+      "Langsam absenken, nicht fallen lassen."
+    ],
     "video_url": "https://www.youtube.com/watch?v=wQQ6N5piDG0",
     "license": {
       "short_name": "own",
@@ -251,8 +311,14 @@
     "duration_s": null,
     "per_side": false,
     "time_budget_s": 45,
-    "cue": "Blick zum Boden, Nacken lang.",
+    "cue": "Blick zum Boden, Nacken lang, beim Absenken ausatmen.",
     "description": "Bauchlage. Arme und Beine gleichzeitig leicht anheben, kurz halten und wieder ablegen.",
+    "tips": [
+      "Einatmen beim Anheben, ausatmen beim Ablegen. Nicht die Luft anhalten.",
+      "Nur leicht anheben, Höhe ist nicht das Ziel.",
+      "Blick zum Boden, Kopf in Verlängerung der Wirbelsäule.",
+      "Oben 2–3 Sekunden halten, ohne Schwung."
+    ],
     "video_url": "https://www.youtube.com/watch?v=ZI95CNiVyKM",
     "license": {
       "short_name": "own",
@@ -275,8 +341,14 @@
     "duration_s": null,
     "per_side": true,
     "time_budget_s": 45,
-    "cue": "Becken bleibt waagerecht, kein Absacken.",
+    "cue": "Beim Hochdrücken ausatmen, Becken bleibt waagerecht.",
     "description": "Rückenlage, ein Bein gestreckt anheben. Mit dem anderen Fuß das Becken anheben und senken.",
+    "tips": [
+      "Durch die Ferse des Standbeins drücken.",
+      "Becken waagerecht halten, die freie Seite sackt nicht ab.",
+      "Ausatmen beim Anheben, einatmen beim Absenken.",
+      "Gesäß anspannen statt möglichst hoch zu kommen."
+    ],
     "video_url": "https://www.youtube.com/watch?v=2kuTPuTBVvI",
     "license": {
       "short_name": "own",
@@ -299,8 +371,14 @@
     "duration_s": null,
     "per_side": false,
     "time_budget_s": 45,
-    "cue": "Wirbel für Wirbel abrollen, ohne Schwung.",
+    "cue": "Einatmen zum Vorbereiten, ausatmen und Wirbel für Wirbel aufrollen.",
     "description": "Rückenlage, Arme über dem Kopf. Langsam Wirbel für Wirbel aufrollen, nach vorn strecken und wieder abrollen.",
+    "tips": [
+      "Einatmen, Arme nach oben, ausatmen und Kopf, Schultern, Rücken nacheinander lösen.",
+      "Oben einatmen, ausatmen beim Abrollen.",
+      "Kein Schwung aus Armen oder Beinen. Leichter: Knie beugen.",
+      "Schultern bleiben weg von den Ohren."
+    ],
     "video_url": "https://www.youtube.com/watch?v=wjbN81QqNZs",
     "license": {
       "short_name": "own",
@@ -323,8 +401,14 @@
     "duration_s": null,
     "per_side": true,
     "time_budget_s": 45,
-    "cue": "Becken bleibt still, Kreise klein und gleichmäßig.",
+    "cue": "Becken bleibt still, Kreise klein, gleichmäßig atmen.",
     "description": "Rückenlage, ein Bein senkrecht nach oben. Mit dem Bein kontrolliert kleine Kreise zeichnen, Richtung wechseln.",
+    "tips": [
+      "Das andere Bein liegt lang am Boden oder ist aufgestellt.",
+      "Becken bleibt ruhig und waagerecht. Wackelt es, Kreis kleiner machen.",
+      "Etwa eine halbe Runde einatmen, eine halbe ausatmen.",
+      "Leichter: Knie des kreisenden Beins etwas beugen."
+    ],
     "video_url": "https://www.youtube.com/watch?v=FG4poRt6QF8",
     "license": {
       "short_name": "own",
@@ -347,8 +431,14 @@
     "duration_s": null,
     "per_side": false,
     "time_budget_s": 45,
-    "cue": "Lang machen, Bauch leicht angespannt.",
+    "cue": "Lang machen, Bauch fest, gleichmäßig weiteratmen.",
     "description": "Bauchlage, Arme und Beine leicht angehoben. Gegengleich Arme und Beine schnell und kontrolliert auf und ab bewegen.",
+    "tips": [
+      "Bauch leicht vom Boden lösen, der untere Rücken bleibt lang.",
+      "Kleine schnelle Bewegungen, keine großen Schläge.",
+      "Rhythmisch atmen, zum Beispiel einige Schläge ein, einige aus.",
+      "Blick zum Boden, Nacken lang."
+    ],
     "video_url": "https://www.youtube.com/watch?v=dVlIT-WZ-N4",
     "license": {
       "short_name": "own",
@@ -371,6 +461,7 @@
     "time_budget_s": 45,
     "cue": "Saubere Haltung, Technik vor Tempo.",
     "description": "Platzhalter: konkrete Kihon-Technik folgt.",
+    "tips": [],
     "video_url": null,
     "license": {
       "short_name": "own",
@@ -393,6 +484,7 @@
     "time_budget_s": null,
     "cue": "Ruhig atmen, Kime am Ende der Technik.",
     "description": "Platzhalter: eine Kata aus der Kata-Liste laufen, so lange wie nötig.",
+    "tips": [],
     "video_url": null,
     "license": {
       "short_name": "own",
@@ -417,6 +509,12 @@
     "time_budget_s": null,
     "cue": "Sanft in die Dehnung atmen, nicht federn.",
     "description": "Platzhalter: Hüftöffner wie tiefer Ausfallschritt oder 90/90, ohne Schmerz.",
+    "tips": [
+      "Langsam und tief atmen, beim Ausatmen etwas tiefer sinken.",
+      "Oberkörper aufrecht. Vorbeugen aus der Hüfte, nicht mit rundem Rücken.",
+      "Dehnung ja, Schmerz nein.",
+      "Bei Druck am Knie eine Unterlage nutzen."
+    ],
     "video_url": null,
     "license": {
       "short_name": "own",
